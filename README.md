@@ -1,4 +1,4 @@
-# Hi, I'm James
+# Hi, I'm Aarush Aayan
 - Computer Science Student
 - Learning Web Development & Python
 - Building projects and learning new technologies
