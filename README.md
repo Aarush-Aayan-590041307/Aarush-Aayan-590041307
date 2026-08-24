@@ -1,16 +1,15 @@
-## Hi there 👋
-
-<!--
-**Aarush-Aayan-590041307/Aarush-Aayan-590041307** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Hi, I'm James
+- Computer Science Student
+- Learning Web Development & Python
+- Building projects and learning new technologies
+## Skills
+- Python
+- HTML / CSS / JavaScript / C
+- Git & GitHub
+## Current Goals
+- Build real-world projects
+- Improve programming and software design skills
+- Contribute to open-source projects
+## Connect With Me
+- LinkedIn: https://www.linkedin.com/in/aarush-aayan-194948430?utm_source=share_via&utm_content=profile&utm_medium=member_android
+- Email: Aarush.41307@stu.upes.ac.in
